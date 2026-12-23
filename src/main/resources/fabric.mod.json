@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "webhitbox",
+  "version": "${version}",
+  "name": "WebHitbox",
+  "description": "Place selected blocks through entity hitboxes.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.webhitbox.WebHitboxClient"],
+    "modmenu": ["com.webhitbox.ModMenuIntegration"]
+  },
+  "mixins": ["webhitbox.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  },
+  "suggests": { "modmenu": "*" }
+}
